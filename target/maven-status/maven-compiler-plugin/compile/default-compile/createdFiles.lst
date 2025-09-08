@@ -1,0 +1,11 @@
+com\library\entity\Category.class
+com\library\service\UserService.class
+com\library\service\LibrarianService.class
+com\library\entity\Librarian.class
+com\library\service\CategoryService.class
+com\library\service\UserBookIssueService.class
+com\library\entity\Book.class
+com\library\entity\UserBookIssue.class
+com\library\main\App.class
+com\library\service\BookService.class
+com\library\entity\User.class
